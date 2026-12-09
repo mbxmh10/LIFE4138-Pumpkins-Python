@@ -1,0 +1,7 @@
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+pumpkins_datasets/*.csv
+!pumpkins_datasets/pumpkins_03.csv
